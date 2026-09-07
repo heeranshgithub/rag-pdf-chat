@@ -16,7 +16,7 @@ from utils.vector_store import (
     save_index,
 )
 
-DEFAULT_PDF = "agents.pdf"
+DEFAULT_PDF = "offer_letter.pdf"
 
 
 def resolve_pdf_path(cli_path: str | None) -> Path:
